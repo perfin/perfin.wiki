@@ -19,3 +19,5 @@ PerFin is a personal finance management application. It allows users to keep tra
 * change account types
 
 ## Data model
+
+![](https://raw.githubusercontent.com/perfin/perfin/master/perfin-model/src/main/doc/entities.png)
